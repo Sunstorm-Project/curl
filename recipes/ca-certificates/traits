@@ -1,0 +1,5 @@
+# Data-only public trust store; source authenticity is pinned separately.
+expected_outputs=data
+workload_profileable=no
+loop_heavy=no
+threads_self_managed=no
