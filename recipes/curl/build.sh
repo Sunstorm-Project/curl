@@ -1,7 +1,7 @@
 PKG_CODE="SSTcurl"
 VERSION="8.19.0"
 URL="https://curl.se/download/curl-8.19.0.tar.gz"
-SHA256=""
+SHA256="2a2c11db4c122691aa23b4363befda1bfd801770bfebf41e1d21cee4f2ab0f71"
 
 build_curl() {
     banner "Building: curl ${VERSION}"
@@ -9,6 +9,7 @@ build_curl() {
     rm -rf "$dest" "${WORK}/curl-${VERSION}"
 
     download "${URL}" "${SOURCES}/curl-${VERSION}.tar.xz"
+    verify_sha256 "${SOURCES}/curl-${VERSION}.tar.xz" "${SHA256}"
     cd "$WORK" && tar xf "${SOURCES}/curl-${VERSION}.tar.xz"
 
     # Patch configure to not add -Werror-implicit-function-declaration
