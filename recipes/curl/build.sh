@@ -1,7 +1,7 @@
 PKG_CODE="SSTcurl"
-VERSION="8.19.0"
-URL="https://curl.se/download/curl-8.19.0.tar.gz"
-SHA256="2a2c11db4c122691aa23b4363befda1bfd801770bfebf41e1d21cee4f2ab0f71"
+VERSION="8.24.0"
+URL="https://curl.se/download/curl-8.24.0.tar.gz"
+SHA256="879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4"
 
 build_curl() {
     banner "Building: curl ${VERSION}"

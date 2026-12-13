@@ -1,7 +1,7 @@
 PKG="SSTcurl"
 NAME="curl - Command line URL transfer tool"
 ARCH="sparc"
-VERSION="8.6.0,REV=1"
+VERSION="8.24.0,REV=1"
 CATEGORY="application"
 VENDOR="Sunstorm Project"
 BASEDIR="/opt/sst"
