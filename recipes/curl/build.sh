@@ -8,9 +8,9 @@ build_curl() {
     local dest="${STAGING}/curl"
     rm -rf "$dest" "${WORK}/curl-${VERSION}"
 
-    download "${URL}" "${SOURCES}/curl-${VERSION}.tar.xz"
-    verify_sha256 "${SOURCES}/curl-${VERSION}.tar.xz" "${SHA256}"
-    cd "$WORK" && tar xf "${SOURCES}/curl-${VERSION}.tar.xz"
+    download "${URL}" "${SOURCES}/curl-${VERSION}.tar.gz"
+    verify_sha256 "${SOURCES}/curl-${VERSION}.tar.gz" "${SHA256}"
+    cd "$WORK" && tar xf "${SOURCES}/curl-${VERSION}.tar.gz"
 
     # Patch configure to not add -Werror-implicit-function-declaration
     sed -i 's/-Werror-implicit-function-declaration//g' "${WORK}/curl-${VERSION}/configure"
